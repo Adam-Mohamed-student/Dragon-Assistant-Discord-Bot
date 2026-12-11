@@ -1,7 +1,6 @@
 <div align="center">
-
-<img src="cloudflare/public/dragon-home.png" alt="Dragon Assistant" width="320">
-
+# THIS PROJECT STILL ISN'T FULLY COMPLETED YET!
+    
 # Dragon Assistant
 
 **An all-in-one Discord bot for community and shop servers.**<br>
