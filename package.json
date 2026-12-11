@@ -1,0 +1,31 @@
+{
+  "name": "advanced-discord-bot",
+  "version": "2.0.0",
+  "description": "DragonSKY server bot: moderation, tickets, payments, giveaways, reminders and slots",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "discord-html-transcripts": "^3.3.0"
+  },
+  "devDependencies": {
+    "axios": "^1.21.1",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "node-schedule": "^2.1.2",
+    "nodemailer": "^10.6.1",
+    "nodemon": "^3.1.14"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "overrides": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  }
+}
