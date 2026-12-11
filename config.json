@@ -1,0 +1,7 @@
+{
+  "clientId": "YOUR_DISCORD_CLIENT_ID",
+  "prefix": ".",
+  "email": {
+    "service": "gmail"
+  }
+}
