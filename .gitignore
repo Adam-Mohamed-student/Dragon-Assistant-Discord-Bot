@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Live server and customer data
+data/*
+!data/.gitkeep
+
+# Dependencies, caches, local state
+node_modules/
+.npm/
+.wrangler/
+.claude/
+*.log
+*.zip
+*.tar.gz
+.impeccable/
+
+.env
+node_modules/
+data/
